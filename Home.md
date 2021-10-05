@@ -11,10 +11,10 @@ See ![Architecture](images/RNS.png)
 
 Read more:
 - [Agent](Agent)
-- [Base](/Base)
+- [Base](Base)
 
 ## Operational security
-See [OpSec](/OpSec)
+See [OpSec](OpSec)
 
 ## Utilities
 See [Utilities](Utilities)
