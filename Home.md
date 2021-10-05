@@ -7,14 +7,14 @@ The Racketeer toolkit operates on an agent/base model and currently supports Win
 
 
 ## Architecture diagram
-See [Architecture](images/RNS.png)
+See ![Architecture](images/RNS.png)
 
 Read more:
-- [Agent](Operations/Agent.md)
-- [Base](Operations/Base.md)
+- [Agent](Agent)
+- [Base](/Base)
 
 ## Operational security
-See [OpSec](Operations/OpSec.md)
+See [OpSec](/OpSec)
 
 ## Utilities
-See [Utilities](Operations/Utilities.md)
+See [Utilities](Utilities)
