@@ -20,17 +20,17 @@ The run of the policy is triggered by providing a correct master key which ensur
 
 RNS Agent is governed by a policy which is comprised of a set of configuration directives used for both the operation of the agent and it's interaction with the assets it is meant to encrypt. The policy can be dynamically pushed to the agent by the base, or it can be embedded into the agent for certain lights out scenarios.
 
-More on [Policy](Pollcy.md)
+More on [Policy](Policy)
 
 The agent is assigned a site id which is used to identify to the base and serves as part of the key structure for encryption operations.
 
 The RNS agent has a set of operational security features that may help with a tighter alignment with emulated ransomware.
 
-More on [OpSec](OpSec.md)
+More on [OpSec](OpSec)
 
 The agent has a secondary (add-on) feature to accept a limited set of commands from a local IPc client in addition or as an alternative to reaching out to base.
 
-More on [IPC client](IPC.md)
+More on [IPC client](IPC)
 
 ## Invocation
 
@@ -41,7 +41,7 @@ Method 1: Lights out background operation
 Method 2: Console logs and options.
  This is useful for local in-field debugging, or for SOC.
   > Note: verbosity of logs can be set remotely by the base as well. Additionally, logs can be collected in memory and sent to the base.
-  More on that in [Base](Base.md).
+  More on that in [Base](Base).
 
 Usage:
 ```sh
@@ -63,7 +63,7 @@ Example:
 ```sh
 .\FileConnector.exe -d -l c -s
 
-2021.02.21 11:25:33.695 Debug   opts.cmdIPCPipe is not set, defaulting to rns
+2021.02.21 11:25:33.695 Debug   opts.IPCPipe is not set, defaulting to rns
 2021.02.21 11:25:33.698 Debug   Log path is NOT specified. Embedded. ......
 2021.02.21 11:25:33.704 Debug   Hiding Console: (0)
 2021.02.21 11:25:33.704 Debug   Initializing ConfigLoader

@@ -201,16 +201,16 @@ Terminate remote agent
 ```
 
 ## Examples (Runtime)
-- [Agent running](../images/agent-running.png)
-- [Agent clear memory logs](../images/agent-clear-remote-memory-0buffer-logs.png)
-- [Agent send policy summary](../images/agent-sent-policy-output.png)
-- [Agent set masterkey on policy](../images/agent-set-masterkey.png)
-- [Agent self termination](../images/agent-terminated.png)
-- [Agent reveals presence after encryption](../images/agent-unhide-message.png)
-- [Agent up verbosity level](../images/agent-up-verbosity-memory.png)
-- [Asset encryption](../images/asset-encrypted.png)
-- [Agent embedded policy - lights out](../images/embed-policy.png)
-- [Operator help system](../images/predictive-command-help.png)
+- [Agent running](images/agent-running.png)
+- [Agent clear memory logs](images/agent-clear-remote-memory-0buffer-logs.png)
+- [Agent send policy summary](images/agent-sent-policy-output.png)
+- [Agent set masterkey on policy](images/agent-set-masterkey.png)
+- [Agent self termination](images/agent-terminated.png)
+- [Agent reveals presence after encryption](images/agent-unhide-message.png)
+- [Agent up verbosity level](images/agent-up-verbosity-memory.png)
+- [Asset encryption](images/asset-encrypted.png)
+- [Agent embedded policy - lights out](images/embed-policy.png)
+- [Operator help system](images/predictive-command-help.png)
 
 # Dev/Build
 Prerequisites:

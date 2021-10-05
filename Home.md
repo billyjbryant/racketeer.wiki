@@ -7,7 +7,7 @@ The Racketeer toolkit operates on an agent/base model and currently supports Win
 
 
 ## Architecture diagram
-[[images/RNS.png|width=450px]]
+[[images/RNS.png|width=450px|alt=Architecture Diagram]]
 
 Read more:
 - [Agent](Agent)
